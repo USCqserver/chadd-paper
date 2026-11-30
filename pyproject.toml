@@ -1,19 +1,35 @@
-[tool.poetry]
+[project]
 name = "chadd-paper"
+version = "0.1.0"
 description = "Data Repository for 'Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression'"
 authors = [
-    "Amy F. Brown <afbrown@usc.edu>",
+    { name = "Amy F. Brown", email = "afbrown@usc.edu" },
 ]
-version = "0.0.3-alpha"
 readme = "README.md"
-packages = [
-    { include = "chadd" }
+license = "LicenseRef-USC-RL-4.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.10,<4.0",
+    "numpy>=2.5.3,<3.0",
+    "pandas>=2.2,<3.0",
+    "notebook>=7.4.3,<8.0",
+    "scipy>=1.18.1,<2.0",
+    "PyYAML>=6.0.2,<7.0",
+    "ipykernel>=6.29.5,<7.0",
 ]
 
-[tool.poetry.dependencies]
-python = ">=3.10,<3.12"
-matplotlib = "^3.10"
-numpy = "^2.2"
-pandas = "^2.2"
-notebook = "^7.4.3"
-scipy = "^1.15.3"
+[project.urls]
+Repository = "https://github.com/USCqserver/chadd-paper"
+Paper = "https://doi.org/10.1103/1d4l-73x6"
+Preprint = "https://arxiv.org/abs/2406.13901"
+Data = "https://doi.org/10.5281/zenodo.15572005"
+
+[tool.poetry]
+packages = [
+    { include = "chadd" },
+]
+
+[build-system]
+requires = ["poetry-core>=2.1,<3.0"]
+build-backend = "poetry.core.masonry.api"

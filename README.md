@@ -1,3 +1,4 @@
+[![PRX Quantum](https://img.shields.io/badge/PRX_Quantum-6%2C_020354_(2025)-blue.svg)](https://doi.org/10.1103/1d4l-73x6)
 [![arXiv](https://img.shields.io/badge/arXiv-2406.13901-b31b1b.svg)](https://arxiv.org/abs/2406.13901)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15572005.svg)](https://doi.org/10.5281/zenodo.15572005)
 [![GitHub release](https://img.shields.io/github/v/release/USCqserver/chadd-paper?include_prereleases&label=pre-release&logo=github)](https://github.com/USCqserver/chadd-paper/releases)
@@ -7,7 +8,13 @@
 Amy F. Brown and Daniel A. Lidar
 
 ## Description
-This repository contains the aggregate data and notebooks to recreate the plots contained in the Chromatic-Hadamard Dynamical Decoupling (CHaDD) paper, "Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression," [![arXiv](https://img.shields.io/badge/arXiv-2406.13901-b31b1b.svg)](https://arxiv.org/abs/2406.13901).
+This repository contains the aggregate data and notebooks to recreate the plots contained in the Chromatic-Hadamard Dynamical Decoupling (CHaDD) paper published in _PRX Quantum_:
+
+**"Efficient Chromatic-Number-Based Multiqubit Decoherence and Crosstalk Suppression"**  
+
+Amy F. Brown and Daniel A. Lidar, _PRX Quantum_ **6**, 020354 (2025)
+
+[Published article](https://doi.org/10.1103/1d4l-73x6) · [arXiv preprint](https://arxiv.org/abs/2406.13901)
 
 This repository is archived on Zenodo at the following DOI: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15572005.svg)](https://doi.org/10.5281/zenodo.15572005).
 
@@ -61,12 +68,12 @@ This research was supported by the Office of the Director of National Intelligen
 
 ## Citation
 
-Please cite the CHaDD preprint and data repository as follows:
+Please cite the published CHaDD paper and data repository as follows:
 
-> **Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression**  
+> **Efficient Chromatic-Number-Based Multiqubit Decoherence and Crosstalk Suppression**  
 > Amy F. Brown, Daniel A. Lidar  
-> arXiv:2406.13901  
-> DOI: [10.48550/arXiv.2406.13901](https://doi.org/10.48550/arXiv.2406.13901)
+> _PRX Quantum_ **6**, 020354 (2025)  
+> DOI: [10.1103/1d4l-73x6](https://doi.org/10.1103/1d4l-73x6)
 
 > **Data Repository for "Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression"**  
 > Amy F. Brown, Daniel A. Lidar  
@@ -74,15 +81,21 @@ Please cite the CHaDD preprint and data repository as follows:
 
 BibTeX:
 ```bibtex
-@misc{brown2025efficientchromaticnumberbasedmultiqubitdecoherence,
-    title={Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression},
+@article{brown2025efficientchromaticnumberbasedmultiqubitdecoherence,
+    title={Efficient Chromatic-Number-Based Multiqubit Decoherence and Crosstalk Suppression},
     author={Amy F. Brown and Daniel A. Lidar},
+    journal={PRX Quantum},
+    volume={6},
+    number={2},
+    pages={020354},
+    month=jun,
     year={2025},
+    publisher={American Physical Society},
     eprint={2406.13901},
     archivePrefix={arXiv},
     primaryClass={quant-ph},
-    doi={10.48550/arXiv.2406.13901},
-    url={https://doi.org/10.48550/arXiv.2406.13901},
+    doi={10.1103/1d4l-73x6},
+    url={https://doi.org/10.1103/1d4l-73x6},
 }
 @software{amy_f_brown_2025_15572005,
     title={Data Repository for "Efficient Chromatic-Number-Based Multi-Qubit Decoherence and Crosstalk Suppression"},
